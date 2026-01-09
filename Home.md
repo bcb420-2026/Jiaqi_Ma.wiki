@@ -1,4 +1,9 @@
-Welcome to the Jiaqi_Ma wiki!
+### Personal Info
+***
+* Name: Jiaqi Ma
+* Programs: BCB specialist + Cell & Molecular Biology Major + CS Minor
+* E-mail: jiaqi.ma@mail.utoronto.ca
+
 
 ***
 ### **ENTRY**
