@@ -1,4 +1,5 @@
-### Docker installation & setup
+### Objective
 
 ***
-1. Download docker <docker>
+1. Initiate student wiki
+2. Install & setup docker
