@@ -1,7 +1,7 @@
 ### 1. Objective
 
 ***
-1.1 Initiate student wiki\
+1.1 Initiate student repo & wiki\
 1.2 Install & setup docker
 
 ### 2. Estimate duration
@@ -12,4 +12,4 @@
 ### 3. Progress
 
 ***
-3.12
+* [User Repo](https://github.com/bcb420-2026/Jiaqi_Ma) & [Wiki](https://github.com/bcb420-2026/Jiaqi_Ma/wiki) initiated
