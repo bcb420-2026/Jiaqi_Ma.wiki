@@ -14,6 +14,14 @@
 ***
 * [User Repo](https://github.com/bcb420-2026/Jiaqi_Ma) & [Wiki](https://github.com/bcb420-2026/Jiaqi_Ma/wiki) initiated
 * `Docker Version 4.55.0 (213807) x86_64 for windows` installed from [dockerdocs](https://docs.docker.com/desktop/setup/install/windows-install/)
+* New image pulled by running
+```
+docker pull risserlin/bcb420-base-image:winter2026
+```
+* New image ran by running
+```
+docker run -e PASSWORD=changeit  -v "$(pwd)":/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2026
+```
 
 ***
 
