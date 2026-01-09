@@ -13,3 +13,8 @@
 
 ***
 * [User Repo](https://github.com/bcb420-2026/Jiaqi_Ma) & [Wiki](https://github.com/bcb420-2026/Jiaqi_Ma/wiki) initiated
+* `Docker Version 4.55.0 (213807) x86_64 for windows` installed from [dockerdocs](https://docs.docker.com/desktop/setup/install/windows-install/)
+My mechine spec:
+OS: Windows 11 25H2 (64 bit)
+Cpu: 11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz (2.80 GHz) 
+WSL: WSL2 Ubuntu version 0.2.1
