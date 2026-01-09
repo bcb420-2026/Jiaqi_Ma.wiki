@@ -7,4 +7,4 @@
 ### Estimate duration
 
 ***
-~2 hours
+2 hours
