@@ -12,3 +12,6 @@
 ### 3. Progress
 
 ***
+3.1 Understand GEO datatype\
+3.2 setup GEOmetadb package\
+3.3 First time encounder SQL/SQLite, learn about SQL basic
