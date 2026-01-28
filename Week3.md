@@ -14,4 +14,7 @@
 ***
 3.1 Understand GEO datatype\
 3.2 setup GEOmetadb package\
-3.3 First time encounder SQL/SQLite, learn about SQL basic
+3.3 First time encounder SQL/SQLite, learn about SQL basic following this [video](https://www.youtube.com/watch?v=7S_tz1z_5bA)\
+3.4 Exploring Platforms (GPL)\
+3.5 finding scRNA-seq & brain data
+
