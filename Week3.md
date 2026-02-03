@@ -36,3 +36,18 @@ sql_fast <- paste0(
 # 2. Run query
 series_counts <- dbGetQuery(con, sql_fast)
 ```
+&nbsp;&nbsp;&nbsp;&nbsp; However, the code above returned 10 entry instead of 8 entry I expect based on [GEOmetadb tutorial 5.5](https://bcb420-2026.github.io/Exercise_Finding_Expression_data/finding-datasets-of-interest.html#require-a-minimum-number-of-samples-per-series)
+```
+> subset(series_counts, sample_count > 6)
+         gse sample_count
+1  GSE201337           48
+2  GSE202601           16
+3  GSE207094           45
+4  GSE212702           84
+5  GSE222982           10
+7  GSE227276           30
+8  GSE231560           15
+9  GSE235755           11
+10 GSE252379           10
+```
+&nbsp;&nbsp;&nbsp;&nbsp; After searching, I found [This webpage](https://www.r-bloggers.com/2010/01/samples-per-seriesdataset-in-the-ncbi-geo-database/) noting the `series_id` of `gsm` table will be in form of `GSE99998,GSE99999` if it's attributed to two study, thus the script on [GEOmetadb tutorial 5.5](https://bcb420-2026.github.io/Exercise_Finding_Expression_data/finding-datasets-of-interest.html#require-a-minimum-number-of-samples-per-series) will loss `gsm`s which attributed to multiple study.
