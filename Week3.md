@@ -23,7 +23,7 @@ num_series <- dbGetQuery(con, paste(
   "select * from gsm where series_id in ('",
   paste(series_of_interest, collapse = "','"), "')", sep = ""))
 ```
-&nbsp;&nbsp;&nbsp;&nbsp; Hangs too long (15 + min). So change query within gse_gsm instead by running
+&nbsp;&nbsp;&nbsp;&nbsp; Hangs too long (15 + min). So change query within gse_gsm instead
 ```
 # 1. Construct the query using the lightweight 'gse_gsm' table
 sql_fast <- paste0(
