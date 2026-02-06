@@ -51,3 +51,8 @@ series_counts <- dbGetQuery(con, sql_fast)
 10 GSE252379           10
 ```
 &nbsp;&nbsp;&nbsp;&nbsp; After searching, I found [This webpage](https://www.r-bloggers.com/2010/01/samples-per-seriesdataset-in-the-ncbi-geo-database/) noting the `series_id` of `gsm` table will be in form of `GSE99998,GSE99999` if it's attributed to two study, thus the script on [GEOmetadb tutorial 5.5](https://bcb420-2026.github.io/Exercise_Finding_Expression_data/finding-datasets-of-interest.html#require-a-minimum-number-of-samples-per-series) will loss `gsm`s which attributed to multiple study.
+
+### 4. Link to work script
+
+***
+[Link](https://github.com/bcb420-2026/Jiaqi_Ma/tree/main/Week3)
