@@ -11,7 +11,8 @@
 ### 3. Progress
 
 ***
-3.1 Follow [Chapter 4](https://bcb420-2026.github.io/Example_Student/id_mapping/biomart-step-by-step.html) step by step
+3.1 Follow [Chapter 4](https://bcb420-2026.github.io/Example_Student/id_mapping/biomart-step-by-step.html) step by step\
+
 3.2 When trying [Chapter 5](https://bcb420-2026.github.io/Example_Student/id_mapping/worked-examples-with-beforeafter-tables.html) example `GSE23397`, In step `5.1.1` the sctipt
 ```
 fetch_geo_supp(gse = params$gse)
