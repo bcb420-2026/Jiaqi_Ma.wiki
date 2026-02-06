@@ -10,6 +10,7 @@ My searching key words are:
 * Injury
 
 Then use google tool feature to subset results within 10 years, and looking for papers published on well known press (e.g., Cell, Nature, Science, etc) for high-quality dataset. Further filter out non-human, single-condition, and restrict access dataset, I found two candidates:
-* [GSE256493](https://www-ncbi-nlm-nih-gov.myaccess.library.utoronto.ca/geo/query/acc.cgi?acc=GSE256493) (Conditions: fetuses, adult)
+* [GSE256493](https://www-ncbi-nlm-nih-gov.myaccess.library.utoronto.ca/geo/query/acc.cgi?acc=GSE256493) (Conditions: fetuses, adult, diseased)
 * [GSE209552](https://www-ncbi-nlm-nih-gov.myaccess.library.utoronto.ca/geo/query/acc.cgi) (Conditions: non-neurological deaths patient, traumatic brain injury)
 
+Among them, both contain raw counts and sufficient amount of repeats. But [GSE256493](https://www-ncbi-nlm-nih-gov.myaccess.library.utoronto.ca/geo/query/acc.cgi?acc=GSE256493) seem to have too many detailed variable, including various age, location, and disease type of 118 samples that will be challenging to analyze in the scope of this assignment. Thus my final choice is [GSE256493](https://www-ncbi-nlm-nih-gov.myaccess.library.utoronto.ca/geo/query/acc.cgi?acc=GSE256493).
