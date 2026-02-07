@@ -40,3 +40,5 @@ I was trying to manually record and define all GSMs that attributed to scRNA-seq
  [9] "GSM6376814" "GSM6376815" "GSM6376816" "GSM6376817" "GSM6376818" "GSM6376819" "GSM6376820" "GSM6376821"
 [17] "GSM6376822"
 ```
+
+# Access data quality
