@@ -44,3 +44,16 @@ I was trying to manually record and define all GSMs that attributed to scRNA-seq
 # Access data quality
 
 * **Note:** All latter analysis is build on [Seurat](https://satijalab.org/seurat/) framework because it's currently the most prevalent comprehensive r package for scRNA-seq analysis and having good documentation. In addition, I'm refering [Heumos et al, 2023](https://doi.org/10.1038/s41576-023-00586-w) for high-level guidence on scRNA-seq analysis. [Heumos et al, 2023](https://doi.org/10.1038/s41576-023-00586-w) comes with a [notebook](https://www.sc-best-practices.org/preamble.html#references) thats is using [Python](https://www.python.org/) for implementation demonstration, but the high-level ideas were same across Python and R.
+
+It's a nightmare trying to load downloaded data into R using [Seurat](https://satijalab.org/seurat/). [Seurat](https://satijalab.org/seurat/)'s standard `Read10X()` function for reading 10X genomics scRNA-seq data is expecting a strict [file format](https://www.10xgenomics.com/support/cn/software/cell-ranger/latest/analysis/outputs/cr-outputs-mex-matrices). But the author of [GSE256493](https://www-ncbi-nlm-nih-gov.myaccess.library.utoronto.ca/geo/query/acc.cgi?acc=GSE256493) just dump all expression data into `GSE209552_RAW.tar`, even include normalized and clustered data.
+
+I first trying to extract all scRNA-seq data using the `sc_gsm_list` (pseudocode below, cause I don't remember the exact syntax I used):
+```
+#pesudocode
+dest_dir <- "data/GSE209552/10x_organized"
+for (gsm in sc_gsm_list) {
+    initiate a new directory named gsm
+    grep all file start with gsm
+}
+```
+But it appears some GSM contains four files, and some contains five. After manual investigation, I suspect some files contain `TE` is a subset of raw count that only contain `Transposable Elements`, the interest of [original paper](https://doi.org/10.1016/j.celrep.2023.113395), counts. Then adding additional filter to only `grep` files end with `matrix`, `barcode`, and `features` (the standard 10X genomics format, also what seurat `Read10X()` function expected). Lastly successfully extract and reorganized 51 files (17 samples * 3 standard file per sample).
