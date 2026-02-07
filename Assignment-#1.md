@@ -16,3 +16,27 @@ Then use google tool feature to subset results within 10 years, and looking for 
 Among them, both contain raw counts and sufficient amount of repeats. But [GSE256493](https://www-ncbi-nlm-nih-gov.myaccess.library.utoronto.ca/geo/query/acc.cgi?acc=GSE256493) seem to have too many detailed variable, including various age, location, and disease type of 118 samples that will be challenging to analyze in the scope of this assignment. Thus my final choice is [GSE256493](https://www-ncbi-nlm-nih-gov.myaccess.library.utoronto.ca/geo/query/acc.cgi?acc=GSE256493).
 
 # Data download
+
+I mainly reference [GEOmetadb Tutorial Chapter 3](https://bcb420-2026.github.io/Exercise_Finding_Expression_data/setting-up-geometadb.html) and [Identifier Mapping Tutorial](https://bcb420-2026.github.io/Example_Student/id_mapping/getting-data-from-geo.html) to complete datadownload. Some adjustments were made to the helper function of [Identifier Mapping Tutorial's helper function](https://github.com/bcb420-2026/Example_Student/blob/main/in_class_exercises/id_mapping/fetch_geo_supp.R) to avoid duplicated download by adding a if branch like below.
+
+```
+  # Check if directory exists AND contains files
+  # if exist return invisible path
+  # id not exist, carry on download
+  if (dir.exists(target_path) && length(list.files(target_path)) > 0) {
+    message(paste("Data found at", target_path, "- Skipping download."))
+    return(invisible(target_path))
+  }
+```
+
+Then I noticed [GSE256493](https://www-ncbi-nlm-nih-gov.myaccess.library.utoronto.ca/geo/query/acc.cgi?acc=GSE256493) contain samples of two different sequencing technique, scRNA-seq and bulk RNA-seq. Analyze them as a bulk without seperated treatment will likely cause significant batch effect. But since even scRNA-seq samples along contain sufficient amount of repeats, I decide to exclue all bulk RNA-seq samples and rely on novel higher through put scRNA-seq to take advantage of it high-resolution.
+
+I was trying to manually record and define all GSMs that attributed to scRNA-seq, but for code elegancy and automation, I read the method section of [original paper](https://doi.org/10.1016/j.celrep.2023.113395) and noticed only scRNA-seq was conducted via `Illumina NextSeq6000` platform, [GPL24676](https://www-ncbi-nlm-nih-gov.myaccess.library.utoronto.ca/geo/query/acc.cgi?acc=GPL24676). Then I use this clue to exclude all bulk RNA-seq samples by query [GEOmetadb](https://www.bioconductor.org/packages/release/bioc/html/GEOmetadb.html).
+
+`sc_gsm_list` object, storing all scRNA-seq GSM:
+```
+> sc_gsm_list
+ [1] "GSM6376803" "GSM6376804" "GSM6376805" "GSM6376806" "GSM6376807" "GSM6376811" "GSM6376812" "GSM6376813"
+ [9] "GSM6376814" "GSM6376815" "GSM6376816" "GSM6376817" "GSM6376818" "GSM6376819" "GSM6376820" "GSM6376821"
+[17] "GSM6376822"
+```
