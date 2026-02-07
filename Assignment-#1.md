@@ -57,3 +57,8 @@ for (gsm in sc_gsm_list) {
 }
 ```
 But it appears some GSM contains four files, and some contains five. After manual investigation, I suspect some files contain `TE` is a subset of raw count that only contain `Transposable Elements`, the interest of [original paper](https://doi.org/10.1016/j.celrep.2023.113395), counts. Then adding additional filter to only `grep` files end with `matrix`, `barcode`, and `features` (the standard 10X genomics format, also what seurat `Read10X()` function expected). Lastly successfully extract and reorganized 51 files (17 samples * 3 standard file per sample). I never thought I would spend so much time on this matter.
+
+For metadata, it's not included in the downloaded file, thus, need to fetched from [GEOmetadb](https://www.bioconductor.org/packages/release/bioc/html/GEOmetadb.html)'s `GSM` table, `characteristics_ch1` column, extracted using code below.
+```
+metadata$Condition <- sub(".*condition:\\s*([^;]+).*", "\\1", metadata$characteristics_ch1, ignore.case = TRUE)
+```
