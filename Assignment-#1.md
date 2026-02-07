@@ -29,7 +29,7 @@ I mainly reference [GEOmetadb Tutorial Chapter 3](https://bcb420-2026.github.io/
   }
 ```
 
-Then I noticed [GSE256493](https://www-ncbi-nlm-nih-gov.myaccess.library.utoronto.ca/geo/query/acc.cgi?acc=GSE256493) contain samples of two different sequencing technique, scRNA-seq and bulk RNA-seq. Analyze them as a bulk without seperated treatment will likely cause significant batch effect. But since even scRNA-seq samples along contain sufficient amount of repeats, I decide to exclue all bulk RNA-seq samples and rely on novel higher through put scRNA-seq to take advantage of it high-resolution.
+Then I noticed [GSE256493](https://www-ncbi-nlm-nih-gov.myaccess.library.utoronto.ca/geo/query/acc.cgi?acc=GSE256493) contain samples of two different sequencing technique, scRNA-seq and bulk RNA-seq. Analyze them as a bulk without seperated treatment will likely cause significant batch effect. But since even scRNA-seq samples along contain sufficient amount of repeats (17), I decide to exclue all bulk RNA-seq samples and rely on novel higher through put scRNA-seq to take advantage of it high-resolution.
 
 I was trying to manually record and define all GSMs that attributed to scRNA-seq, but for code elegancy and automation, I read the method section of [original paper](https://doi.org/10.1016/j.celrep.2023.113395) and noticed only scRNA-seq was conducted via `Illumina NextSeq6000` platform, [GPL24676](https://www-ncbi-nlm-nih-gov.myaccess.library.utoronto.ca/geo/query/acc.cgi?acc=GPL24676). Then I use this clue to exclude all bulk RNA-seq samples by query [GEOmetadb](https://www.bioconductor.org/packages/release/bioc/html/GEOmetadb.html).
 
