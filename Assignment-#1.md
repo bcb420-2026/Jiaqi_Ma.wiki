@@ -62,3 +62,5 @@ For metadata, it's not included in the downloaded file, thus, need to fetched fr
 ```
 metadata$Condition <- sub(".*condition:\\s*([^;]+).*", "\\1", metadata$characteristics_ch1, ignore.case = TRUE)
 ```
+
+Lastly, insert metadata information into corresponding `Seurat object`'s metadata layer to finalize data loading.
