@@ -77,4 +77,8 @@ So the final plot reflecting the data quality contains:
 
 For figure caption, I first trying to embed it into code chunk, but after knitting it, realize I can't adjust the style of font. I kind want the figure number to **Bolded**. So I swtich to in-text figure caption.
 
-The over all statistics polt seems resonable, followed negative binomial distribution at a g
+The over all statistics polt seems resonable, followed negative binomial distribution at a glance. But When I further plot the `mitochondrial transcript percentage`, one sample, `GSM637681` stand out to have significantly higher `mitochondrial transcript percentage`. My intuition is this sample is low-quality and maybe I should remove it as an outlier. But for safty, I plot the over all statistics again, pre sample this time.
+
+Interestingly, `GSM637681` is still the sample of lowest depth and coverage. More than that, tbi group was observed to varied on depth and coverage more than control. I mean, the [original paper](https://doi.org/10.1016/j.celrep.2023.113395) is published on `Cell`, I will just assume there are no problem with their wet lab. And if this variance is due to biological difference, a hypothesis I have is the group, or term, `Traumatic Brain Injury (TBI)`, is too broad that cover different intensity and pathology just because they caused by external force. But to varify this hypothesis will be complecate, may be conduct a `differential gene expression analysis` among 12 tbi group? Oh, and the number of cells in each sample also varies.
+
+Back to the page, my next step is to decide whether remove `GSM637681` as a outlier. I think i'm saft to do so, because the depth, coverage result aligned with `mitochondrial transcript percentage`. In addition, a potential benifit is this could slightly fix cell number imbalance between control and tbi group.
