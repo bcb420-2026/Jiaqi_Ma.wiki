@@ -77,3 +77,4 @@ So the final plot reflecting the data quality contains:
 
 For figure caption, I first trying to embed it into code chunk, but after knitting it, realize I can't adjust the style of font. I kind want the figure number to **Bolded**. So I swtich to in-text figure caption.
 
+The over all statistics polt seems resonable, followed negative binomial distribution at a g
