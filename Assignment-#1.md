@@ -64,3 +64,15 @@ metadata$Condition <- sub(".*condition:\\s*([^;]+).*", "\\1", metadata$character
 ```
 
 Lastly, insert metadata information into corresponding `Seurat object`'s metadata layer to finalize data loading.
+
+Move to Access data quality, I didn't find a specific slides on [course quercus](https://q.utoronto.ca/courses/415975/modules) that tackle how to access a expression data's quality, so I'm going to refer [Seurat](https://satijalab.org/seurat/) workflow and [Heumos et al, 2023](https://doi.org/10.1038/s41576-023-00586-w).
+
+The sequencing depth and coverage can be infered by the number of total amount of identifier and unique identifier. In seurat, this two into were packed into `nCount_RNA` and `nFeature_RNA` in `meta.data` layer when create `seurat object`, which is very convenience. In addition, report need to report the sample size, which is number of GSM and cells in this dataset.
+
+So the final plot reflecting the data quality contains:
+* Number of unique identifier (infer coverage)
+* Number of total amount of identifier (infer depth)
+* Number of samples
+* Number of cells
+
+For figure caption, I first trying to embed it into code chunk, but after knitting it, realize I can't adjust the style of font. I kind want the figure number to **Bolded**. So I swtich to in-text figure caption.
