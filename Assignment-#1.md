@@ -82,3 +82,9 @@ The over all statistics polt seems resonable, followed negative binomial distrib
 Interestingly, `GSM637681` is still the sample of lowest depth and coverage. More than that, tbi group was observed to varied on depth and coverage more than control. I mean, the [original paper](https://doi.org/10.1016/j.celrep.2023.113395) is published on `Cell`, I will just assume there are no problem with their wet lab. And if this variance is due to biological difference, a hypothesis I have is the group, or term, `Traumatic Brain Injury (TBI)`, is too broad that cover different intensity and pathology just because they caused by external force. But to varify this hypothesis will be complecate, may be conduct a `differential gene expression analysis` among 12 tbi group? Oh, and the number of cells in each sample also varies.
 
 Back to the page, my next step is to decide whether remove `GSM637681` as a outlier. I think i'm saft to do so, because the depth, coverage result aligned with `mitochondrial transcript percentage`. In addition, a potential benifit is this could slightly fix cell number imbalance between control and tbi group.
+
+Yeah! The identifier is already `HUGO` symbol, no additional mapping needed. But some of the symbol have version nummber, I'm wondering should I trim it.
+```
+> head(rownames(combined_seurat))
+[1] "MIR1302-2HG" "FAM138A"     "OR4F5"       "AL627309.1"  "AL627309.3"  "AL627309.2" 
+```
