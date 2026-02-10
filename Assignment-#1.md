@@ -92,3 +92,5 @@ Yeah! The identifier is already `HUGO` symbol, no additional mapping needed. But
 For cleaning, I was thinking carefully about whether should I remove certain cells, inspired by [this](https://stats.stackexchange.com/questions/200534/is-it-ok-to-remove-outliers-from-data/200923) resource on quercus. I suspect `GSM637681` is contaminated but can't really verify. Then I check the [original paper](https://doi.org/10.1016/j.celrep.2023.113395) want to learn from them. What they did is remove cell of which have lower than three mean absolute deviation from the median number of reads and need to contain more than 1000 `nFeature_RNA`. This critera finally remove `9511/24621 = 38.6%` cells! Which from my perspective might be too much. 
 
 Then I try to remove `GSM637681` and remove cells have more than `10%` mitochondrial transcript percentage, which removed `2887/24621 = 11.7%` cells, `~25%` less than [original paper](https://doi.org/10.1016/j.celrep.2023.113395)'s removal. So I guess it's safe to do so.
+
+# Normalization
