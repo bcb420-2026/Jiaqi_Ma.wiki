@@ -20,3 +20,40 @@ Error in Rscript_render(f, render_args, render_meta, add1, add2) :
 I nevigate the the source file and saw a prompt at the top notifying package `tidyverse` is needed but not installed. After instaled, the call `bookdown::render_book(".")` and returned withou error.
 
 3.2 I decide to write practics script in `.rmd` file instead of `.r`. Cuz the experience from writing assignment #1 using `.rmd` makes me agree `.rmd` is better in terms of documentation.
+
+3.3 When loading `tidyverse` package, there are a lot of conflict function, functions of same name from different packages, I'm not sure should I fix it now or ignore them. I will just ignore them cuz I'm lazy
+
+```
+> library(tidyverse)
+── Attaching core tidyverse packages ──────────────────────────────────────────────── tidyverse 2.0.0 ──
+✔ forcats   1.0.1     ✔ purrr     1.2.0
+✔ lubridate 1.9.5     ✔ tidyr     1.3.2
+── Conflicts ────────────────────────────────────────────────────────────────── tidyverse_conflicts() ──
+✖ data.table::between()    masks dplyr::between()
+✖ Biobase::combine()       masks BiocGenerics::combine(), dplyr::combine()
+✖ tidyr::expand()          masks Matrix::expand()
+✖ tidyr::extract()         masks R.utils::extract()
+✖ dplyr::filter()          masks stats::filter()
+✖ data.table::first()      masks dplyr::first()
+✖ lubridate::hour()        masks data.table::hour()
+✖ lubridate::isoweek()     masks data.table::isoweek()
+✖ lubridate::isoyear()     masks data.table::isoyear()
+✖ dplyr::lag()             masks stats::lag()
+✖ data.table::last()       masks dplyr::last()
+✖ lubridate::mday()        masks data.table::mday()
+✖ lubridate::minute()      masks data.table::minute()
+✖ lubridate::month()       masks data.table::month()
+✖ tidyr::pack()            masks Matrix::pack()
+✖ BiocGenerics::Position() masks ggplot2::Position(), base::Position()
+✖ lubridate::quarter()     masks data.table::quarter()
+✖ lubridate::second()      masks data.table::second()
+✖ biomaRt::select()        masks dplyr::select()
+✖ purrr::transpose()       masks data.table::transpose()
+✖ tidyr::unpack()          masks Matrix::unpack()
+✖ lubridate::wday()        masks data.table::wday()
+✖ lubridate::week()        masks data.table::week()
+✖ lubridate::yday()        masks data.table::yday()
+✖ lubridate::year()        masks data.table::year()
+ℹ Use the conflicted package to force all conflicts to become errors
+```
+```
