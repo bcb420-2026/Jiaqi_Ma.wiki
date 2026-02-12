@@ -58,3 +58,12 @@ I nevigate the the source file and saw a prompt at the top notifying package `ti
 ```
 
 3.4 Since I'm writing my script in a different directory from the tutorial book, thus the `source("./supp_functions.R")` won't work. So I manually move [supp_functions.R](https://github.com/bcb420-2026/Example_Student/blob/main/in_class_exercises/normalization/supp_functions.R) into the directory where scritp reside.
+
+3.5 change 
+```
+dge <- DGEList(counts = counts)
+```
+to
+```
+dge <- DGEList(counts = x)
+```
