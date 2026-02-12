@@ -67,3 +67,6 @@ to
 ```
 dge <- DGEList(counts = x)
 ```
+
+# 4. Link to work script
+[here](https://github.com/bcb420-2026/Jiaqi_Ma/tree/main/Week5)
