@@ -96,3 +96,5 @@ Then I try to remove `GSM637681` and remove cells have more than `10%` mitochond
 Update: After discuss with instructor about the difference between `scRNA-seq` and `snRNA-seq`, especially assess and interpert `Mitochondrial transcript percentage`, I felt I need a update. In short, because `snRNA-seq` only include nucleus, conceptually, the `Mitochondrial transcript percentage` should be `0%`. However, it's not the case in `GSE209552`. So I when to read their [original paper](https://doi.org/10.1016/j.celrep.2023.113395) again to see how they tackle this contradiction. But it turns out they didn't assess `Mitochondrial transcript percentage` at all, the only clue I found is in their `limitation` section they mentioned the tissue's quality is not ideal because the nature of tbi and sampled post-mortem.
 
 # Normalization
+
+So, 
