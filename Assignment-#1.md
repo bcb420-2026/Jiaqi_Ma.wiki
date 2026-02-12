@@ -97,4 +97,4 @@ Update: After discuss with instructor about the difference between `scRNA-seq` a
 
 # Normalization
 
-So, 
+So, [Lytal et al, 2020](https://doi.org/10.3389/fgene.2020.00041) discussed the problem with `TMM` and `RLE` normalization in `scRNA-seq`, basically is their assumption `most gene are not differentially expressed` is violated since `scRNA-seq` data is `zero-iniflated`. In addition, two normalization benchmark paper, [Ge et al, 2025](https://doi.org/10.1371/journal.pone.0335102), [Lytal et al, 2020](https://doi.org/10.3389/fgene.2020.00041) all used the simple library size normalization as baseline, and the [original paper](https://doi.org/10.1016/j.celrep.2023.113395) is also using library size normalization. So I will just stick with simple library size normalization. There are some advance distribution based normalization like `scnorm`, `sctransform`, `scran` developed specifially for `scRNA-seq`, but I'm too lazy to learn, and seurat's simple library size normalization is so eazy to use.
