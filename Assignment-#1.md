@@ -123,3 +123,5 @@ R crashed when trying to convert `dgCMatrix` to `data.frame`. I will just leave 
 Due to memory constrain, R frequently crashed. I will switch to my PC instead on on laptop.
 
 To generate `MDS` plot, I need to run `seurat::RunPCA`, but this function crashed R **every time**. I'm not sure if it's still memory issue, I checked the task manager while running, the memory is not fully loaded. I will try load the resulting seurat object only.
+
+Yes, it's memory issue, finally solved by only scale the top 2000 gene defined by `seurat::FindVariableFeatures()` fcuntion.
