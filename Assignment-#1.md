@@ -106,3 +106,11 @@ combined_seurat <- NormalizeData(combined_seurat, normalization.method = "LogNor
 Ok, now the visualization difference between `bulk RNA-seq` and `scRNA-seq` bothered me. For `bulk RNA-seq` simply plot the `GSMs` on X-axis and expression level, count or normalized count, on Y-axis. But for `scRNA-seq` should I plot `GSMs` on X-axis or randomlly select some cells to plot on X-axis. I think I sould randomlly select cells to plot on X-axis, since my normalization is divide the count of a gene my the sum of read of a cell and then log normalized it. In that case, a `GSMs` don't really have a expression level of a gene. I can't simply add up all normalized expression level of a gene cause `log(a) + log(b) = log(ab)`, it's not biologically meaningfull. Maybe I can use the `pseudobulk` idea, which is basicall average up all cells' count of a given GSMs and treat them as a bulk RNA-seq, then I can plot them same as `bulk RNA-seq`. But indeed, I think the best way is to plot `all` cells on X-axis, but my laptop will definitely crash.
 
 Find out average log-transformed count don't make biologicall sense too, cause averaging them is just `(log(a) + log(b))/2` also involved `+` operation. I will just randomly pick one cell from each `GSM`.
+
+Weird bug again
+```
+> # 2. Extract Pre-Normalization Data (Raw Counts)> # Pull the raw counts matrix, convert to dense matrix, then dataframe> raw_matrix <- as.matrix(GetAssayData(single_cell_seurat, layer = "counts"))Error in (function (cond) :
+
+error in evaluating the argument 'x' in selecting a method for function 'as.matrix': GetAssayData doesn't work for multiple layers in v5 assay.
+```
+This github issue (https://github.com/satijalab/seurat/issues/8304) has solved this problem, basiclly seurat's version conflict.
