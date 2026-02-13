@@ -117,3 +117,5 @@ Error in (function (cond) :
 error in evaluating the argument 'x' in selecting a method for function 'as.matrix': GetAssayData doesn't work for multiple layers in v5 assay.
 ```
 This github issue (https://github.com/satijalab/seurat/issues/8304) has solved this problem, basiclly seurat's version conflict.
+
+R crashed when trying to convert `dgCMatrix` to `data.frame`. I will just leave final result as `dgCMatrix`, they are basically same for repesent expression matrix.
