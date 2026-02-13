@@ -109,7 +109,10 @@ Find out average log-transformed count don't make biologicall sense too, cause a
 
 Weird bug again
 ```
-> # 2. Extract Pre-Normalization Data (Raw Counts)> # Pull the raw counts matrix, convert to dense matrix, then dataframe> raw_matrix <- as.matrix(GetAssayData(single_cell_seurat, layer = "counts"))Error in (function (cond) :
+> # 2. Extract Pre-Normalization Data (Raw Counts)
+> # Pull the raw counts matrix, convert to dense matrix, then dataframe
+> raw_matrix <- as.matrix(GetAssayData(single_cell_seurat, layer = "counts"))
+Error in (function (cond) :
 
 error in evaluating the argument 'x' in selecting a method for function 'as.matrix': GetAssayData doesn't work for multiple layers in v5 assay.
 ```
