@@ -125,3 +125,7 @@ Due to memory constrain, R frequently crashed. I will switch to my PC instead on
 To generate `MDS` plot, I need to run `seurat::RunPCA`, but this function crashed R **every time**. I'm not sure if it's still memory issue, I checked the task manager while running, the memory is not fully loaded. I will try load the resulting seurat object only.
 
 Yes, it's memory issue, finally solved by only scale the top 2000 gene defined by `seurat::FindVariableFeatures()` fcuntion and only send those 2000 gene to PCA
+
+# DE analysis 
+
+I start to regret, `sc/snRNA-seq` is way differ from `bulk RNA-seq` than I expect, nearly every step need some adjustment. None of the resource I refer to talk about quasi-likelihood model and Biological Coefficient of Variance (BCV) plot in their DE analysis, but just calling some magic function yield a DE list. And the [DE tutorial](https://bcb420-2026.github.io/Example_Student/differential_expression/edger_dataset2.html) is using `edgeR`, I have totally no idea how to integrate seurat with edgeR. I even doubet if they are integratable.
