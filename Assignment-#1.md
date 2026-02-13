@@ -120,4 +120,4 @@ This github issue (https://github.com/satijalab/seurat/issues/8304) has solved t
 
 R crashed when trying to convert `dgCMatrix` to `data.frame`. I will just leave final result as `dgCMatrix`, they are basically same for repesent expression matrix.
 
-Due to memory constrain, R frequently crashed.
+Due to memory constrain, R frequently crashed. I will switch to my PC instead on on laptop.
