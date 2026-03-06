@@ -2,7 +2,7 @@
 
 1.1 Complete G:Profiler assignment
 
-1.2 Complete GSEA assignment (https://baderlab.github.io/CBW_Pathways_2024/gsea-lab.html)
+1.2 Complete GSEA assignment follow [barder lab's GSEA tutorial](https://baderlab.github.io/CBW_Pathways_2024/gsea-lab.html), but change the input Gene set from Pancreatic Ductal Adenocarcinoma samples to [mesenchymal vs immunoreactive ovarian cancer subtypes](https://github.com/bcb420-2020/Student_Wiki/blob/master/MesenvsImmuno_RNASeq_ranks.rnk)
 
 1.3 Complete Assignment #2
 
