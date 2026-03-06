@@ -2,7 +2,7 @@
 
 1.1 Complete G:Profiler assignment
 
-1.2 Complete GSEA assignment
+1.2 Complete GSEA assignment (https://baderlab.github.io/CBW_Pathways_2024/gsea-lab.html)
 
 1.3 Complete Assignment #2
 
