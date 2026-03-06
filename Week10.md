@@ -16,15 +16,36 @@
 
 3.11 What is the top term returned in each data source?
 
+-    GO:BP: Immune process (GO:002376)
+-    Reactome: Immune system (REAC:R-HSA-109581)
+-    Wiki pathway: TYROBP causal network in microglia (WP3945)
+
 3.12 How many genes are in each of the above genesets returned? (hint, in the Detailed results tab of g:profiler results if you click on the arrows next to the stats heading you will be able to see the number of genes in a term, number of genes in your query and number of genes in your query that are also in your term)
+
+-    GO:BP: 2817
+-    Reactome: 2085
+-    Wiki pathway: 60
 
 3.13 How many genes from our query are found in the above genesets?
 
+-    GO:BP: 291
+-    Reactome: 217
+-    Wiki pathway: 27
+
 3.14 Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?
+
+-    Yes, the top terms changed form general immune response & process to more specific antigen processing and T-cell activation
 
 3.15 Which of the 4 ovarian cancer expression subtypes do you think this list represents?
 
+-    Immunoreactive
+
 3.16 Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?
+
+-    GO:0050896
+-    GO:0006950
+-    GO:0051716
+-    GO:0048518
 
 ## 3.2 GSEA
 
