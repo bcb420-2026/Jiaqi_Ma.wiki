@@ -32,11 +32,11 @@
 
 3.22 What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions:
 
-3.221 What is its pvalue, ES, NES and FDR associated with it.
+    3.221 What is its pvalue, ES, NES and FDR associated with it.
 
-3.222 How many genes in its leading edge?
+    3.222 How many genes in its leading edge?
 
-3.223 What is the top gene associated with this geneset.
+    3.223 What is the top gene associated with this geneset.
 
 ## 3.3 Assignment #2
 
