@@ -15,4 +15,11 @@ saveRDS(Condition_DE_list, file = "a1_result/a1_de_result.rds")
 ```
 
 Just realize for `.Rmd` to compile on another machine, A1's result need to be accessable via internet. And only ranked `DEGs` list is needed for A2. Thus I pushed `a1_de_result.rds` to my [repo](https://github.com/bcb420-2026/Jiaqi_Ma/blob/main/a1_result/a1_de_result.rds) and fetch it via github rather than on disk in A2 script.
-# Introduction to Assignment #1
+
+# Modify DEGs ranking
+
+multiple genes have `p_val_adj` of 0. Thus the ranking score introduced in lecture will creact tied ranking. I will use the ranking score `p_FC`
+
+$$\mathtt{p\_FC} = (1 - \mathtt{p\_val\_adj}) \times \mathtt{avg\_log2\_FC}$$
+
+I used in previous project to solve this tie.
