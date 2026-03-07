@@ -51,13 +51,28 @@
 
 3.21 Explain the reasons for using each of the above parameters.
 
+-    maximum geneset size of 200 is to avoid general enriched term (i.e., immune response)
+-    minimum geneset size of 15 is to avoid low confidence term that contain small number of gene.
+
 3.22 What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions:
+
+-    The top geneset for Mesenchymal is `HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION%MSIGDBHALLMARK%HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION`
+-    The top geneset for Immunoreactive is `HALLMARK_INTERFERON_ALPHA_RESPONSE%MSIGDBHALLMARK%HALLMARK_INTERFERON_ALPHA_RESPONSE`
 
     3.221 What is its pvalue, ES, NES and FDR associated with it.
 
+-    Mesenchymal: (0, 0.86283517, 2.5677896, 0)
+-    Immunoreactive: (0, -0.8528943, -2.8893864, 0)
+
     3.222 How many genes in its leading edge?
 
+-    Mesenchymal: 85
+-    Immunoreactive: 58
+
     3.223 What is the top gene associated with this geneset.
+
+-    Mesenchymal: FBN1
+-    Immunoreactive: GBP4
 
 ## 3.3 Assignment #2
 
