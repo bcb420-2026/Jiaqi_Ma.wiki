@@ -14,4 +14,5 @@ saveRDS(combined_seurat_filtered, file = "a1_result/a1_seurat_result.rds")
 saveRDS(Condition_DE_list, file = "a1_result/a1_de_result.rds")
 ```
 
+Just realize for `.Rmd` to compile on another machine, A1's result need to be accessable via internet. And only ranked `DEGs` list is needed for A2. Thus I pushed `a1_de_result.rds` to my [repo](https://github.com/bcb420-2026/Jiaqi_Ma/blob/main/a1_result/a1_de_result.rds) and fetch it via github rather than on disk in A2 script.
 # Introduction to Assignment #1
