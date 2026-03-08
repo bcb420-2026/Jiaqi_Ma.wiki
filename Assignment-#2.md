@@ -23,3 +23,5 @@ multiple genes have `p_val_adj` of 0. Thus the ranking score introduced in lectu
 # Thresholded over-representation analysis
 
 Just realize I applide Thresholding in A1 when identifing DEGs, I need to modify my A1 script and result.
+
+The origional paper, [Garze et al, 2023](https://doi.org/10.1016/j.celrep.2023.113395), didn't specify which GO category they used for annotation. But their `Figure 2c` indicate `GO:BP`. So I will also use `GO:BP`.
