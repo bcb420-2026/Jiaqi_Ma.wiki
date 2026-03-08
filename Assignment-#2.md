@@ -21,3 +21,5 @@ Just realize for `.Rmd` to compile on another machine, A1's result need to be ac
 multiple genes have `p_val_adj` of 0. Thus the ranking score introduced in lecture will creact tied ranking. I will use the ranking score `p_FC = (1 - p_val_adj) * avg_log2FC` I used in previous project to solve this tie.
 
 # Thresholded over-representation analysis
+
+Just realize I applide Thresholding in A1 when identifing DEGs, I need to modify my A1 script and result.
