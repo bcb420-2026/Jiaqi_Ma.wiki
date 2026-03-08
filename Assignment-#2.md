@@ -25,3 +25,7 @@ multiple genes have `p_val_adj` of 0. Thus the ranking score introduced in lectu
 Just realize I applide Thresholding in A1 when identifing DEGs, I need to modify my A1 script and result.
 
 The origional paper, [Garze et al, 2023](https://doi.org/10.1016/j.celrep.2023.113395), didn't specify which GO category they used for annotation. But their `Figure 2c` indicate `GO:BP`. So I will also use `GO:BP`.
+
+# Non-thresholded over-representation analysis
+
+Barder lab's tutorial on [Run GSEA from within R](https://risserlin.github.io/CBW_pathways_workshop_R_notebooks/run-gsea-from-within-r.html) state that GSEA don't have an official R package to run it, and the enviroment set up of GSEA java seems to tedious. I will just use GSEA desktop JAVA and manually pipe data.
