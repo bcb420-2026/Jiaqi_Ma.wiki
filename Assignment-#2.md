@@ -146,3 +146,5 @@ Why there are olfactory and sperm motility pathway envolved???
 20 | PROTEIN SYNTHESIS: ISOLEUCINE%SMPDB%SMP0111872 | Details ... | 74 | -0.74 | -2.74 | 0.000 | 0.000 | 0.000 | 3133 | tags=47%, list=20%, signal=59%
 ```
 Why 18/20 of the top 20 pathway is amino acid synthesis???
+
+Ok the olfactory pathway in up-regulated list is actually aligned with post-tbi olfactory dysfunction/impairment in literature ([Liu et al, 2023](https://doi-org.myaccess.library.utoronto.ca/10.1016/j.bbi.2023.08.004), [Luca et al, 2023](https://doi.org/10.3389/fneur.2023.1193406), [Xydakis et al, 2015](https://doi.org/10.1212/WNL.0000000000001475), [Langdon et al, 2018](https://doi.org/10.1089/neu.2017.5230))
