@@ -29,3 +29,65 @@ The origional paper, [Garze et al, 2023](https://doi.org/10.1016/j.celrep.2023.1
 # Non-thresholded over-representation analysis
 
 Barder lab's tutorial on [Run GSEA from within R](https://risserlin.github.io/CBW_pathways_workshop_R_notebooks/run-gsea-from-within-r.html) state that GSEA don't have an official R package to run it, and the enviroment set up of GSEA java seems to tedious. I will just use GSEA desktop JAVA and manually pipe data.
+
+I'm trying to load the latest .gmt file from [barder's lab](https://download.baderlab.org/EM_Genesets/current_release/Human/symbol/Human_GOBP_AllPathways_noPFOCR_no_GO_iea_March_02_2026_symbol.gmt), but it seemingly bugged.
+
+```
+<Error Details>
+
+
+
+---- Full Error Message ----
+
+There were errors: ERROR(S) #:1
+
+Parsing trouble
+
+java.lang.RuntimeException: There were errors: ERROR(S) #:6102 ...
+
+
+
+---- Stack Trace ----
+
+# of exceptions: 1
+
+------There were errors: ERROR(S) #:6102
+
+GeneSets should have unique names. The lookup is case INsensitive. Found duplicate name: Human_GOBP_AllPathways_no_iea_March_2026.gmt#HALLMARK_P53_PATHWAY%MSIGDBHALLMARK%HALLMARK_P53_PATHWAY
+
+...
+
+GeneSets should have unique names. The lookup is case INsensitive. Found duplicate name: Human_GOBP_AllPathways_no_iea_March_2026.gmt#CLEAR CELL RENAL CELL CARCINOMA PATHWAYS%WIKIPATHWAYS_20260211%WP4018%HOMO SAPIENS
+
+
+
+at org.gsea_msigdb.gsea/edu.mit.broad.genome.Errors.barfIfNotEmptyRuntime(Errors.java:77)
+
+at org.gsea_msigdb.gsea/edu.mit.broad.genome.Errors.barfIfNotEmptyRuntime(Errors.java:63)
+
+at org.gsea_msigdb.gsea/edu.mit.broad.genome.objects.AbstractGeneSetMatrix.initMatrix(AbstractGeneSetMatrix.java:56)
+
+at org.gsea_msigdb.gsea/edu.mit.broad.genome.objects.DefaultGeneSetMatrix.<init>(DefaultGeneSetMatrix.java:38)
+
+at org.gsea_msigdb.gsea/edu.mit.broad.genome.parsers.GmtParser.parse(GmtParser.java:122)
+
+at org.gsea_msigdb.gsea/edu.mit.broad.genome.parsers.ParserFactory.readGeneSetMatrixT(ParserFactory.java:716)
+
+at org.gsea_msigdb.gsea/edu.mit.broad.genome.parsers.ParserFactory.read(ParserFactory.java:774)
+
+at org.gsea_msigdb.gsea/edu.mit.broad.genome.parsers.ParserFactory.read(ParserFactory.java:736)
+
+at org.gsea_msigdb.gsea/edu.mit.broad.genome.parsers.ParserWorker.doInBackground(ParserWorker.java:53)
+
+at java.desktop/javax.swing.SwingWorker$1.call(Unknown Source)
+
+at java.base/java.util.concurrent.FutureTask.run(Unknown Source)
+
+at java.desktop/javax.swing.SwingWorker.run(Unknown Source)
+
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+
+at java.base/java.lang.Thread.run(Unknown Source)
+```
