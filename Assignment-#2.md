@@ -145,6 +145,8 @@ Why there are olfactory and sperm motility pathway envolved???
 19 | PROTEIN SYNTHESIS: ARGININE%SMPDB%SMP0111853 | Details ... | 74 | -0.73 | -2.74 | 0.000 | 0.000 | 0.000 | 3133 | tags=47%, list=20%, signal=59%
 20 | PROTEIN SYNTHESIS: ISOLEUCINE%SMPDB%SMP0111872 | Details ... | 74 | -0.74 | -2.74 | 0.000 | 0.000 | 0.000 | 3133 | tags=47%, list=20%, signal=59%
 ```
-Why 18/20 of the top 20 pathway is amino acid synthesis???
+Why 18/20 of the top 20 pathway is protein synthesis???
 
 Ok the olfactory pathway in up-regulated list is actually aligned with post-tbi olfactory dysfunction/impairment in literature ([Liu et al, 2023](https://doi-org.myaccess.library.utoronto.ca/10.1016/j.bbi.2023.08.004), [Luca et al, 2023](https://doi.org/10.3389/fneur.2023.1193406), [Xydakis et al, 2015](https://doi.org/10.1212/WNL.0000000000001475), [Langdon et al, 2018](https://doi.org/10.1089/neu.2017.5230)). For the sperm motility, I suspect may result from sample's sex bias. Recall that there exist and only exist two female sample in TBI group.
+
+For the protein synthesis in down-regulated list, I'm still not sure. The point is this protein synthesis are not specific to any protein family, but globally. Maybe a conpensatory respons to metabolism failure and starving by globally enhance all protein's translation? 
