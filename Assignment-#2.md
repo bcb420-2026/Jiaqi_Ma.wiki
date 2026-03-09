@@ -93,7 +93,7 @@ at java.base/java.lang.Thread.run(Unknown Source)
 ```
 I will use the second latest, also the one I used for GSEA assignment.
 
-The result of GSEA is kinda odd, I don't know how to interpre them. 
+The result of GSEA is kinda odd, I don't know how to interpre them. The top 20 pathway of either regulation direction is shown below.
 ```
 # Up-reg in control
 <html>
@@ -145,3 +145,4 @@ Why there are olfactory and sperm motility pathway envolved???
 19 | PROTEIN SYNTHESIS: ARGININE%SMPDB%SMP0111853 | Details ... | 74 | -0.73 | -2.74 | 0.000 | 0.000 | 0.000 | 3133 | tags=47%, list=20%, signal=59%
 20 | PROTEIN SYNTHESIS: ISOLEUCINE%SMPDB%SMP0111872 | Details ... | 74 | -0.74 | -2.74 | 0.000 | 0.000 | 0.000 | 3133 | tags=47%, list=20%, signal=59%
 ```
+Why 18/20 of the top 20 pathway is amino acid synthesis???
