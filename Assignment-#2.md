@@ -147,4 +147,4 @@ Why there are olfactory and sperm motility pathway envolved???
 ```
 Why 18/20 of the top 20 pathway is amino acid synthesis???
 
-Ok the olfactory pathway in up-regulated list is actually aligned with post-tbi olfactory dysfunction/impairment in literature ([Liu et al, 2023](https://doi-org.myaccess.library.utoronto.ca/10.1016/j.bbi.2023.08.004), [Luca et al, 2023](https://doi.org/10.3389/fneur.2023.1193406), [Xydakis et al, 2015](https://doi.org/10.1212/WNL.0000000000001475), [Langdon et al, 2018](https://doi.org/10.1089/neu.2017.5230))
+Ok the olfactory pathway in up-regulated list is actually aligned with post-tbi olfactory dysfunction/impairment in literature ([Liu et al, 2023](https://doi-org.myaccess.library.utoronto.ca/10.1016/j.bbi.2023.08.004), [Luca et al, 2023](https://doi.org/10.3389/fneur.2023.1193406), [Xydakis et al, 2015](https://doi.org/10.1212/WNL.0000000000001475), [Langdon et al, 2018](https://doi.org/10.1089/neu.2017.5230)). For the sperm motility, I suspect may result from sample's sex bias. Recall that there exist and only exist two female sample in TBI group.
