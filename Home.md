@@ -25,7 +25,7 @@ By time
 By work
 * [Docker](https://github.com/bcb420-2026/Jiaqi_Ma/wiki/Week1)
 * [[Normalization]]
-* [[Identifier mapping]]
+* [Identifier mapping](https://github.com/bcb420-2026/Jiaqi_Ma/wiki/Week4)
 * [[Differential expression]]
 * [[Annotation sources]]
 * [[G_Profiler]]
