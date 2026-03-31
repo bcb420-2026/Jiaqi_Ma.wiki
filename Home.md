@@ -31,6 +31,6 @@ By work
 * [G_Profiler](https://github.com/bcb420-2026/Jiaqi_Ma/wiki/Week10)
 * [GSEA](https://github.com/bcb420-2026/Jiaqi_Ma/wiki/Week10)
 * [GEO exploration](https://github.com/bcb420-2026/Jiaqi_Ma/wiki/Week3)
-* [[Dataset Selection]]
+* [Dataset Selection](https://github.com/bcb420-2026/Jiaqi_Ma/wiki/Assignment-%231)
 * [[Assignment #1]]
 * [[Assignment #2]]
