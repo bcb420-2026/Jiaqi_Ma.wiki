@@ -30,7 +30,7 @@ By work
 * [[Annotation sources]]
 * [[G_Profiler]]
 * [[GSEA]]
-* [[GEO exploration]]
+* [GEO exploration](https://github.com/bcb420-2026/Jiaqi_Ma/wiki/Week3)
 * [[Dataset Selection]]
 * [[Assignment #1]]
 * [[Assignment #2]]
