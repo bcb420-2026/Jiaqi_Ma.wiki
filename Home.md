@@ -23,6 +23,14 @@ By time
 * [[Week13]]
 
 By work
-
+* [[Docker]]
+* [[Normalization]]
+* [[Identifier mapping]]
+* [[Differential expression]]
+* [[Annotation sources]]
+* [[G_Profiler]]
+* [[GSEA]]
+* [[GEO exploration]]
+* [[Dataset Selection]]
 * [[Assignment #1]]
 * [[Assignment #2]]
