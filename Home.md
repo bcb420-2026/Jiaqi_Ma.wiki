@@ -27,7 +27,7 @@ By work
 * [Normalization](https://github.com/bcb420-2026/Jiaqi_Ma/wiki/Week5)
 * [Identifier mapping](https://github.com/bcb420-2026/Jiaqi_Ma/wiki/Week4)
 * [[Differential expression]]
-* [[Annotation sources]]
+* [Annotation sources](https://github.com/bcb420-2026/Jiaqi_Ma/wiki/Week8)
 * [[G_Profiler]]
 * [[GSEA]]
 * [GEO exploration](https://github.com/bcb420-2026/Jiaqi_Ma/wiki/Week3)
