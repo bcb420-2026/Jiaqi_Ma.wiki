@@ -7,6 +7,7 @@
 
 ***
 ### **Journal**
+By time
 * [[Week1]]
 * [[Week2]]
 * [[Week3]]
@@ -20,5 +21,8 @@
 * [[Week11]]
 * [[Week12]]
 * [[Week13]]
+
+By work
+
 * [[Assignment #1]]
 * [[Assignment #2]]
