@@ -29,7 +29,7 @@ By work
 * [[Differential expression]]
 * [Annotation sources](https://github.com/bcb420-2026/Jiaqi_Ma/wiki/Week8)
 * [G_Profiler](https://github.com/bcb420-2026/Jiaqi_Ma/wiki/Week10)
-* [[GSEA]]
+* [GSEA](https://github.com/bcb420-2026/Jiaqi_Ma/wiki/Week10)
 * [GEO exploration](https://github.com/bcb420-2026/Jiaqi_Ma/wiki/Week3)
 * [[Dataset Selection]]
 * [[Assignment #1]]
