@@ -2,6 +2,7 @@
 
 ***
 1.1 prepare presentation slides
+
 1.2 Practics presentation present
 
 ### 2. Estimate duration
